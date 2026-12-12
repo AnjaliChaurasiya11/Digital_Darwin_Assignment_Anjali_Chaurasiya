@@ -1,0 +1,15 @@
+{"step": 1, "agent": "orchestrator", "event": "plan", "tool": null, "args": {"agents": ["triage_agent", "account_agent", "policy_agent"]}, "status": "ok", "latency_ms": 3317.843}
+{"step": 2, "agent": "triage_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "triage_agent", "goal": "Triage the message for damage and refund request", "inputs": {"case_id": "CASE-019"}}, "status": "ok", "latency_ms": 0}
+{"step": 3, "agent": "triage_agent", "event": "tool_call", "tool": "kb_search", "args": {"query": "damage and refund policy", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 4, "agent": "triage_agent", "event": "tool_result", "tool": "kb_search", "args": {"attempt": 1}, "status": "ok", "latency_ms": 44.091}
+{"step": 5, "agent": "triage_agent", "event": "tool_call", "tool": "kb_get_article", "args": {"article_id": "KB-002", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 6, "agent": "triage_agent", "event": "tool_result", "tool": "kb_get_article", "args": {"attempt": 1}, "status": "ok", "latency_ms": 17.865}
+{"step": 7, "agent": "account_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "account_agent", "goal": "Verify the order and customer history", "inputs": {"case_id": "CASE-019"}}, "status": "ok", "latency_ms": 0}
+{"step": 8, "agent": "account_agent", "event": "tool_call", "tool": "order_get", "args": {"order_id": "O9999", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 9, "agent": "account_agent", "event": "tool_result", "tool": "order_get", "args": {"attempt": 1}, "status": "ok", "latency_ms": 11.099}
+{"step": 10, "agent": "account_agent", "event": "tool_call", "tool": "customer_get", "args": {"customer_id": "C1001", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 11, "agent": "account_agent", "event": "tool_result", "tool": "customer_get", "args": {"attempt": 1}, "status": "ok", "latency_ms": 11.641}
+{"step": 12, "agent": "account_agent", "event": "tool_call", "tool": "refunds_list", "args": {"customer_id": "C1001", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 13, "agent": "account_agent", "event": "tool_result", "tool": "refunds_list", "args": {"attempt": 1}, "status": "ok", "latency_ms": 10.705}
+{"step": 14, "agent": "policy_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "policy_agent", "goal": "Compute refund eligibility and net money", "inputs": {"case_id": "CASE-019"}}, "status": "ok", "latency_ms": 0}
+{"step": 15, "agent": "orchestrator", "event": "final", "tool": null, "args": {"llm_calls": 7, "citations": []}, "status": "abstained", "latency_ms": 0}

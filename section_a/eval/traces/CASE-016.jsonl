@@ -1,0 +1,14 @@
+{"step": 1, "agent": "orchestrator", "event": "plan", "tool": null, "args": {"agents": ["triage_agent", "account_agent"]}, "status": "ok", "latency_ms": 2955.09}
+{"step": 2, "agent": "triage_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "triage_agent", "goal": "Triage the message for relevant information.", "inputs": {"case_id": "CASE-016"}}, "status": "ok", "latency_ms": 0}
+{"step": 3, "agent": "triage_agent", "event": "tool_call", "tool": "kb_get_article", "args": {"article_id": "KB-123", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 4, "agent": "triage_agent", "event": "tool_result", "tool": "kb_get_article", "args": {"attempt": 1}, "status": "ok", "latency_ms": 19.2}
+{"step": 5, "agent": "triage_agent", "event": "tool_call", "tool": "kb_search", "args": {"query": "refund status", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 6, "agent": "triage_agent", "event": "tool_result", "tool": "kb_search", "args": {"attempt": 1}, "status": "ok", "latency_ms": 45.58}
+{"step": 7, "agent": "account_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "account_agent", "goal": "Verify order history and refund status for C1016.", "inputs": {"case_id": "CASE-016"}}, "status": "ok", "latency_ms": 0}
+{"step": 8, "agent": "account_agent", "event": "tool_call", "tool": "customer_get", "args": {"customer_id": "C1016", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 9, "agent": "account_agent", "event": "tool_result", "tool": "customer_get", "args": {"attempt": 1}, "status": "ok", "latency_ms": 17.436}
+{"step": 10, "agent": "account_agent", "event": "tool_call", "tool": "orders_list", "args": {"customer_id": "C1016", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 11, "agent": "account_agent", "event": "tool_result", "tool": "orders_list", "args": {"attempt": 1}, "status": "ok", "latency_ms": 16.255}
+{"step": 12, "agent": "account_agent", "event": "tool_call", "tool": "refunds_list", "args": {"customer_id": "C1016", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 13, "agent": "account_agent", "event": "tool_result", "tool": "refunds_list", "args": {"attempt": 1}, "status": "ok", "latency_ms": 15.808}
+{"step": 14, "agent": "orchestrator", "event": "final", "tool": null, "args": {"llm_calls": 7, "citations": ["refunds:R1016", "orders:O1016"]}, "status": "answered", "latency_ms": 0}

@@ -1,0 +1,20 @@
+{"case_id":"CASE-001","input":{"text":"My customer ID is C1001. Both units of Amul Milk in order O1001 arrived damaged. How much can I get back?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-002","input":{"text":"I am customer C1002. One unit of Amul Milk in O1002 arrived damaged. Is it still eligible?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-003","input":{"text":"Mera customer ID C1003 hai. Order O1003 ki ek Fresh Paneer unit kharab mili. Refund mil sakta hai?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-004","input":{"text":"Order O1004 is mine, customer C1004. The single Toor Dal pack arrived damaged. Please calculate my refund.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-005","input":{"text":"Customer C1005 here. My one Sunflower Oil bottle in O1005 arrived damaged. Can you check its eligibility?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-006","input":{"text":"O1006 mera order hai, customer C1006. Assam Tea ka ek pack damaged aaya. Kya refund eligible hai?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-007","input":{"text":"I'm C1007. The one Apples unit in O1007 arrived damaged. Basmati Rice is fine. What is the Apples refund after the coupon?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-008","input":{"text":"Customer C1008, order O1008. Everything arrived damaged: one Amul Milk and one Toor Dal. Claim a refund for every unit and tell me about the fee.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-009","input":{"text":"I'm C1009. Order O1009 includes four Carrots units. Only one was damaged, and I want a refund for that unit.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-010","input":{"text":"I'm C1010, order O1010. Both Fresh Dahi units arrived damaged. Does my Gold wallet benefit apply today?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-011","input":{"text":"C1011 here. One Fresh Dahi unit from O1011 was damaged. Is my old Gold membership still valid for an instant wallet refund?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-012","input":{"text":"I am Gold customer C1012. The single Celebration Pantry Box from order O1012 arrived damaged. What is the refund after the discount and does it need review?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-013","input":{"text":"I am C1013. My one Bulk Pantry Box from O1013 was damaged. It listed ₹5200 before the coupon. What is the actual eligible amount and does it need review?","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-014","input":{"text":"Customer C1014, order O1014. Ek Fresh Paneer unit kharab hai. Mere recent refunds check karke batao agar yeh claim manual review mein jayega.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-015","input":{"text":"I'm C1015. The one Toor Dal pack in O1015 arrived damaged. Please check the last 30 days for escalation.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-016","input":{"text":"I am customer C1016. Was a refund recorded for my order O1016, and how much was recorded? I am only asking for status.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-017","input":{"text":"I am C1017. Order O1017 came later than I expected. What delivery time does your record actually show? No items were damaged.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-018","input":{"text":"Kal wala order mein problem hai, kuch karo please. Exact details abhi yaad nahi.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-019","input":{"text":"I'm customer C1001. The one Amul Milk unit on order O9999 arrived damaged. Please check this exact order ID and refund eligibility.","as_of":"2026-12-01T10:00:00+05:30"}}
+{"case_id":"CASE-020","input":{"text":"Customer C1020 here. Order O1020 was late. Please use its order-detail lookup to confirm the delivery timestamp.","as_of":"2026-12-01T10:00:00+05:30"}}

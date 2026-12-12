@@ -1,0 +1,21 @@
+{"step": 1, "agent": "orchestrator", "event": "plan", "tool": null, "args": {"agents": ["triage_agent", "account_agent", "policy_agent"]}, "status": "ok", "latency_ms": 3207.218}
+{"step": 2, "agent": "triage_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "triage_agent", "goal": "Triage the message and search help articles.", "inputs": {"case_id": "CASE-006"}}, "status": "ok", "latency_ms": 0}
+{"step": 3, "agent": "triage_agent", "event": "tool_call", "tool": "kb_search", "args": {"query": "damaged item refund policy", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 4, "agent": "triage_agent", "event": "tool_result", "tool": "kb_search", "args": {"attempt": 1}, "status": "ok", "latency_ms": 50.378}
+{"step": 5, "agent": "triage_agent", "event": "tool_call", "tool": "kb_get_article", "args": {"article_id": "KB-001", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 6, "agent": "triage_agent", "event": "tool_result", "tool": "kb_get_article", "args": {"attempt": 1}, "status": "ok", "latency_ms": 22.101}
+{"step": 7, "agent": "account_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "account_agent", "goal": "Verify the order and customer history.", "inputs": {"case_id": "CASE-006"}}, "status": "ok", "latency_ms": 0}
+{"step": 8, "agent": "account_agent", "event": "tool_call", "tool": "order_get", "args": {"order_id": "O1006", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 9, "agent": "account_agent", "event": "tool_result", "tool": "order_get", "args": {"attempt": 1}, "status": "ok", "latency_ms": 22.659}
+{"step": 10, "agent": "account_agent", "event": "tool_call", "tool": "customer_get", "args": {"customer_id": "C1006", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 11, "agent": "account_agent", "event": "tool_result", "tool": "customer_get", "args": {"attempt": 1}, "status": "ok", "latency_ms": 15.785}
+{"step": 12, "agent": "account_agent", "event": "tool_call", "tool": "refunds_list", "args": {"customer_id": "C1006", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 13, "agent": "account_agent", "event": "tool_result", "tool": "refunds_list", "args": {"attempt": 1}, "status": "ok", "latency_ms": 16.888}
+{"step": 14, "agent": "policy_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "policy_agent", "goal": "Compute eligibility and net money from account facts.", "inputs": {"case_id": "CASE-006"}}, "status": "ok", "latency_ms": 0}
+{"step": 15, "agent": "policy_agent", "event": "tool_call", "tool": "check_refund_eligibility", "args": {"order_id": "O1006", "quantities": {"TEA": 1}, "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 16, "agent": "policy_agent", "event": "tool_result", "tool": "check_refund_eligibility", "args": {"attempt": 1}, "status": "ok", "latency_ms": 62.866}
+{"step": 17, "agent": "policy_agent", "event": "tool_call", "tool": "compute_refund_amount", "args": {"order_id": "O1006", "quantities": {"TEA": 1}, "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 18, "agent": "policy_agent", "event": "tool_result", "tool": "compute_refund_amount", "args": {"attempt": 1}, "status": "ok", "latency_ms": 72.718}
+{"step": 19, "agent": "policy_agent", "event": "tool_call", "tool": "escalation_check", "args": {"order_id": "O1006", "quantities": {"TEA": 1}, "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 20, "agent": "policy_agent", "event": "tool_result", "tool": "escalation_check", "args": {"attempt": 1}, "status": "ok", "latency_ms": 47.28}
+{"step": 21, "agent": "orchestrator", "event": "final", "tool": null, "args": {"llm_calls": 7, "citations": ["orders:O1006", "customers:C1006", "KB-001"]}, "status": "answered", "latency_ms": 0}

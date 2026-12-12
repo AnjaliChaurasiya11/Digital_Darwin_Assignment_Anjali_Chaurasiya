@@ -1,0 +1,36 @@
+{
+  "base_model": "Qwen/Qwen3-0.6B",
+  "base_revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "data": {
+    "train.jsonl": {
+      "sha256": "1ee1d6313bcc1a473e258742e4c499f31d8c17ddf49159c6b5fa5f286ec93d89",
+      "rows": 1500
+    },
+    "validation.jsonl": {
+      "sha256": "a0cca861d50ffcb4ffc41e59cff06ad83bc20ad9199cc3ce7fc4381348f773e9",
+      "rows": 200
+    },
+    "test.jsonl": {
+      "sha256": "4383a3d0bb6b9bf71de717f5275f144a49789ea0428581940f66e4e43c56acfd",
+      "rows": 200
+    }
+  },
+  "base": {
+    "valid_json_share": 0.035,
+    "strict_schema_share": 0.035,
+    "field_f1": 0.07093596059113301,
+    "exact_match": 0.005
+  },
+  "finetuned": {
+    "valid_json_share": 1.0,
+    "strict_schema_share": 0.995,
+    "field_f1": 0.9727225939269172,
+    "exact_match": 0.87
+  },
+  "delta_finetuned_minus_base": {
+    "valid_json_share": 0.965,
+    "strict_schema_share": 0.96,
+    "field_f1": 0.9017866333357841,
+    "exact_match": 0.865
+  }
+}

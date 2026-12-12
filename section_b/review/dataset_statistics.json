@@ -1,0 +1,100 @@
+{
+  "train": {
+    "rows": 1500,
+    "min_words": 42,
+    "max_words": 83,
+    "intents": {
+      "cancel_order": 180,
+      "damaged_item": 200,
+      "late_delivery": 200,
+      "missing_item": 200,
+      "other": 180,
+      "payment_issue": 180,
+      "refund_status": 180,
+      "wrong_item": 180
+    },
+    "sentiments": {
+      "negative": 500,
+      "neutral": 500,
+      "positive": 500
+    },
+    "null_fields": {
+      "amount_inr": 636,
+      "city": 518,
+      "order_id": 356,
+      "product_name": 405
+    },
+    "detected_hinglish": 609,
+    "detected_hinglish_share": 0.406,
+    "declared_hinglish": 600,
+    "mean_hindi_lexicon_token_share_in_mixed_messages": 0.549
+  },
+  "validation": {
+    "rows": 200,
+    "min_words": 42,
+    "max_words": 76,
+    "intents": {
+      "cancel_order": 20,
+      "damaged_item": 20,
+      "late_delivery": 20,
+      "missing_item": 20,
+      "other": 20,
+      "payment_issue": 20,
+      "refund_status": 40,
+      "wrong_item": 40
+    },
+    "sentiments": {
+      "negative": 66,
+      "neutral": 67,
+      "positive": 67
+    },
+    "null_fields": {
+      "amount_inr": 87,
+      "city": 71,
+      "order_id": 42,
+      "product_name": 72
+    },
+    "detected_hinglish": 84,
+    "detected_hinglish_share": 0.42,
+    "declared_hinglish": 80,
+    "mean_hindi_lexicon_token_share_in_mixed_messages": 0.4729
+  },
+  "test": {
+    "rows": 200,
+    "min_words": 42,
+    "max_words": 77,
+    "intents": {
+      "cancel_order": 40,
+      "damaged_item": 20,
+      "late_delivery": 20,
+      "missing_item": 20,
+      "other": 40,
+      "payment_issue": 20,
+      "refund_status": 20,
+      "wrong_item": 20
+    },
+    "sentiments": {
+      "negative": 66,
+      "neutral": 67,
+      "positive": 67
+    },
+    "null_fields": {
+      "amount_inr": 69,
+      "city": 60,
+      "order_id": 36,
+      "product_name": 61
+    },
+    "detected_hinglish": 80,
+    "detected_hinglish_share": 0.4,
+    "declared_hinglish": 80,
+    "mean_hindi_lexicon_token_share_in_mixed_messages": 0.4663
+  },
+  "cross_split": {
+    "threshold": 0.8,
+    "max_jaccard": 0.2816,
+    "max_pair": [
+      "TE-0034",
+      "TR-1094"
+    ]
+  }
+}

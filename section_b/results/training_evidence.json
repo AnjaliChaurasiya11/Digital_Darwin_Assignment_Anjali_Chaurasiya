@@ -1,0 +1,39 @@
+{
+  "config": {
+    "base_model": "Qwen/Qwen3-0.6B",
+    "base_revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "sequence_limit": 768,
+    "seed": 42,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "epochs": 2,
+    "train_micro_batch": 2,
+    "eval_micro_batch": 4,
+    "gradient_accumulation": 8,
+    "learning_rate": 0.0001,
+    "gradient_checkpointing": true,
+    "fp16": true,
+    "bf16": false
+  },
+  "train_examples": 1500,
+  "validation_examples": 200,
+  "maximum_training_tokens": 365,
+  "trainable_parameters": 10092544,
+  "model_parameters": 606142464,
+  "gpu": "Tesla T4",
+  "cuda_build": "12.6",
+  "peak_allocated_bytes": 1362316288,
+  "steps": 188,
+  "trainer_summary": {
+    "train_runtime": 0.0909,
+    "train_samples_per_second": 32985.671,
+    "train_steps_per_second": 2067.102,
+    "total_flos": 2642761482240000.0,
+    "train_loss": 0.0,
+    "epoch": 2.0
+  },
+  "resumed_from": "checkpoint-188",
+  "started_unix": 1797051809.8866246,
+  "finished_unix": 1797051812.071607
+}

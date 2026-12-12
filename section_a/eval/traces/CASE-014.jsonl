@@ -1,0 +1,13 @@
+{"step": 1, "agent": "orchestrator", "event": "plan", "tool": null, "args": {"agents": ["triage_agent", "account_agent", "policy_agent"]}, "status": "ok", "latency_ms": 4189.181}
+{"step": 2, "agent": "triage_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "triage_agent", "goal": "Triage the message for damage/wrong item and refund request.", "inputs": {"case_id": "CASE-014"}}, "status": "ok", "latency_ms": 0}
+{"step": 3, "agent": "triage_agent", "event": "tool_call", "tool": "kb_search", "args": {"query": "kharab item refund process", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 4, "agent": "triage_agent", "event": "tool_result", "tool": "kb_search", "args": {"attempt": 1}, "status": "ok", "latency_ms": 16.321}
+{"step": 5, "agent": "triage_agent", "event": "tool_call", "tool": "kb_get_article", "args": {"article_id": "KB-001", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 6, "agent": "triage_agent", "event": "tool_result", "tool": "kb_get_article", "args": {"attempt": 1}, "status": "ok", "latency_ms": 7.741}
+{"step": 7, "agent": "account_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "account_agent", "goal": "Verify order O1014 and refund history for C1014.", "inputs": {"case_id": "CASE-014"}}, "status": "ok", "latency_ms": 0}
+{"step": 8, "agent": "account_agent", "event": "tool_call", "tool": "order_get", "args": {"order_id": "O1014", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 9, "agent": "account_agent", "event": "tool_result", "tool": "order_get", "args": {"attempt": 1}, "status": "ok", "latency_ms": 8.596}
+{"step": 10, "agent": "account_agent", "event": "tool_call", "tool": "refunds_list", "args": {"customer_id": "C1014", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 11, "agent": "account_agent", "event": "tool_result", "tool": "refunds_list", "args": {"attempt": 1}, "status": "ok", "latency_ms": 7.048}
+{"step": 12, "agent": "policy_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "policy_agent", "goal": "Compute eligibility and net money for manual refund review.", "inputs": {"case_id": "CASE-014"}}, "status": "ok", "latency_ms": 0}
+{"step": 13, "agent": "orchestrator", "event": "final", "tool": null, "args": {"llm_calls": 7, "citations": []}, "status": "needs_clarification", "latency_ms": 0}

@@ -1,0 +1,304 @@
+{
+  "rows": 200,
+  "valid_json_rows": 200,
+  "valid_json_share": 1.0,
+  "strict_schema_rows": 199,
+  "strict_schema_share": 0.995,
+  "normalized_schema_share": 0.995,
+  "exact_match_rows": 174,
+  "exact_match": 0.87,
+  "field_f1": 0.9727225939269172,
+  "field_micro": {
+    "tp": 945,
+    "fp": 25,
+    "fn": 28,
+    "precision": 0.9742268041237113,
+    "recall": 0.9712230215827338,
+    "f1": 0.9727225939269172
+  },
+  "per_field": {
+    "intent": {
+      "tp": 180,
+      "fp": 19,
+      "fn": 20,
+      "precision": 0.9045226130653267,
+      "recall": 0.9,
+      "f1": 0.9022556390977443,
+      "accuracy": 0.9
+    },
+    "sentiment": {
+      "tp": 198,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.9949748743718593,
+      "recall": 0.99,
+      "f1": 0.9924812030075187,
+      "accuracy": 0.99
+    },
+    "order_id": {
+      "tp": 161,
+      "fp": 2,
+      "fn": 3,
+      "precision": 0.9877300613496932,
+      "recall": 0.9817073170731707,
+      "f1": 0.9847094801223242,
+      "accuracy": 0.985
+    },
+    "product_name": {
+      "tp": 137,
+      "fp": 2,
+      "fn": 2,
+      "precision": 0.9856115107913669,
+      "recall": 0.9856115107913669,
+      "f1": 0.9856115107913669,
+      "accuracy": 0.985
+    },
+    "city": {
+      "tp": 139,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9928571428571429,
+      "f1": 0.996415770609319,
+      "accuracy": 0.995
+    },
+    "amount_inr": {
+      "tp": 130,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9923664122137404,
+      "recall": 1.0,
+      "f1": 0.9961685823754789,
+      "accuracy": 0.99
+    }
+  },
+  "intent_macro_f1": 0.8749697829838223,
+  "intent_per_class": {
+    "late_delivery": {
+      "tp": 20,
+      "fp": 8,
+      "fn": 0,
+      "precision": 0.7142857142857143,
+      "recall": 1.0,
+      "f1": 0.8333333333333334
+    },
+    "missing_item": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 14,
+      "precision": 1.0,
+      "recall": 0.3,
+      "f1": 0.46153846153846156
+    },
+    "damaged_item": {
+      "tp": 17,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.85,
+      "f1": 0.918918918918919
+    },
+    "wrong_item": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "refund_status": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1": 0.9473684210526315
+    },
+    "payment_issue": {
+      "tp": 20,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "f1": 0.9523809523809523
+    },
+    "cancel_order": {
+      "tp": 39,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1": 0.9873417721518988
+    },
+    "other": {
+      "tp": 40,
+      "fp": 9,
+      "fn": 0,
+      "precision": 0.8163265306122449,
+      "recall": 1.0,
+      "f1": 0.898876404494382
+    }
+  },
+  "by_language": {
+    "english": {
+      "rows": 120,
+      "valid_json_share": 1.0,
+      "exact_match": 0.9166666666666666
+    },
+    "hinglish": {
+      "rows": 80,
+      "valid_json_share": 1.0,
+      "exact_match": 0.8
+    }
+  },
+  "entity_hallucination_rate": 0.0017482517482517483,
+  "entity_hallucination_count": 1,
+  "predicted_entity_count": 572,
+  "missing_entity_accuracy": 0.986784140969163,
+  "missing_entity_slots": 227,
+  "error_examples": [
+    {
+      "id": "TE-0166",
+      "input": "I need to cancel the order before the rider collects the groceries from the store. This request is for my order in Surat. Please use TE-7336-0166 as the order number. I have written down the information I can see in the app for your reference. You can reply here when you have had a chance to check the information.",
+      "expected": {
+        "intent": "cancel_order",
+        "sentiment": "neutral",
+        "order_id": "TE-7336-0166",
+        "product_name": null,
+        "city": "Surat",
+        "amount_inr": null
+      },
+      "normalized_prediction": {
+        "intent": "cancel_order",
+        "sentiment": null,
+        "order_id": "TE-7336-0166",
+        "product_name": null,
+        "city": "Surat",
+        "amount_inr": null
+      },
+      "raw_text": "{\"intent\": \"cancel_order\", \"sentiment\": null, \"order_id\": \"TE-7336-0166\", \"product_name\": null, \"city\": \"Surat\", \"amount_inr\": null}",
+      "raw_schema_errors": [
+        "invalid:sentiment"
+      ],
+      "incorrect_fields": [
+        "intent",
+        "sentiment",
+        "order_id",
+        "product_name",
+        "city",
+        "amount_inr"
+      ],
+      "hypothesis_to_check": "The JSON shape or value types violate the contract. Inspect the reported schema errors.",
+      "proposed_improvement": "Add examples for the invalid types and required null keys, then reevaluate strict schema validity."
+    },
+    {
+      "id": "TE-0063",
+      "input": "Dono delivered bags khol ke dekhe, bill ka ek product kisi mein nahi nikla. Order number TE-3656-0063 use kar lena please. Maine Bengaluru mein delivery ke liye order kiya tha. Is experience se bahut irritate ho gaya hoon, is baar seedha jawab chahiye. App se jawab bhej do, free hoke main update dekh lunga.",
+      "expected": {
+        "intent": "missing_item",
+        "sentiment": "negative",
+        "order_id": "TE-3656-0063",
+        "product_name": null,
+        "city": "Bengaluru",
+        "amount_inr": null
+      },
+      "normalized_prediction": {
+        "intent": "late_delivery",
+        "sentiment": "negative",
+        "order_id": "TE-3656-0063",
+        "product_name": null,
+        "city": "Bengaluru",
+        "amount_inr": null
+      },
+      "raw_text": "{\"intent\": \"late_delivery\", \"sentiment\": \"negative\", \"order_id\": \"TE-3656-0063\", \"product_name\": null, \"city\": \"Bengaluru\", \"amount_inr\": null}",
+      "raw_schema_errors": [],
+      "incorrect_fields": [
+        "intent"
+      ],
+      "hypothesis_to_check": "The selected intent differs from the labeled primary request. Check which event the customer is asking about.",
+      "proposed_improvement": "Add validation examples contrasting the predicted and expected intents on similar wording."
+    },
+    {
+      "id": "TE-0019",
+      "input": "Rider store se saman lene aaye uske pehle mujhe order cancel karwana hai. Mere paas order ID TE-2086-0019 saved hai. Jis amount ki baat hai woh ₹3,244.25 hai. Yeh mere basket ke tomatoes ke baare mein hai. Maine Hyderabad mein delivery ke liye order kiya tha. Aapki service ka experience achha raha hai aur isko dekhne ke liye shukriya. Details abhi yaad hain isliye turant sab likh kar bhej raha hoon.",
+      "expected": {
+        "intent": "cancel_order",
+        "sentiment": "positive",
+        "order_id": "TE-2086-0019",
+        "product_name": "tomatoes",
+        "city": "Hyderabad",
+        "amount_inr": 3244.25
+      },
+      "normalized_prediction": {
+        "intent": "cancel_order",
+        "sentiment": "negative",
+        "order_id": "TE-2086-0019",
+        "product_name": "tomatoes",
+        "city": "Hyderabad",
+        "amount_inr": 3244.25
+      },
+      "raw_text": "{\"intent\": \"cancel_order\", \"sentiment\": \"negative\", \"order_id\": \"TE-2086-0019\", \"product_name\": \"tomatoes\", \"city\": \"Hyderabad\", \"amount_inr\": 3244.25}",
+      "raw_schema_errors": [],
+      "incorrect_fields": [
+        "sentiment"
+      ],
+      "hypothesis_to_check": "The sentiment label differs. Check whether the overall tone is mixed, emphatic or purely informational.",
+      "proposed_improvement": "Cover polite complaints and gratitude paired with unresolved requests in the training data."
+    },
+    {
+      "id": "TE-0062",
+      "input": "I unpacked both of the delivered bags and one billed product was in neither bag. The order reference is TE-5040-0062. My delivery address is in Visakhapatnam. This is about the cooking oil from my basket. I have written down the information I can see in the app for your reference. I wanted to write the details down while they were still fresh in my mind.",
+      "expected": {
+        "intent": "missing_item",
+        "sentiment": "neutral",
+        "order_id": "TE-5040-0062",
+        "product_name": "cooking oil",
+        "city": "Visakhapatnam",
+        "amount_inr": null
+      },
+      "normalized_prediction": {
+        "intent": "other",
+        "sentiment": "neutral",
+        "order_id": "TE-5040-0062",
+        "product_name": "cooking oil",
+        "city": "Visakhapatnam",
+        "amount_inr": null
+      },
+      "raw_text": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": \"TE-5040-0062\", \"product_name\": \"cooking oil\", \"city\": \"Visakhapatnam\", \"amount_inr\": null}",
+      "raw_schema_errors": [],
+      "incorrect_fields": [
+        "intent"
+      ],
+      "hypothesis_to_check": "The selected intent differs from the labeled primary request. Check which event the customer is asking about.",
+      "proposed_improvement": "Add validation examples contrasting the predicted and expected intents on similar wording."
+    },
+    {
+      "id": "TE-0080",
+      "input": "I unpacked both of the delivered bags and one billed product was in neither bag. The item I mean is paneer. I placed the order for delivery in Indore. I have written down the information I can see in the app for your reference. You can reply here when you have had a chance to check the information.",
+      "expected": {
+        "intent": "missing_item",
+        "sentiment": "neutral",
+        "order_id": null,
+        "product_name": "paneer",
+        "city": "Indore",
+        "amount_inr": null
+      },
+      "normalized_prediction": {
+        "intent": "other",
+        "sentiment": "neutral",
+        "order_id": null,
+        "product_name": "paneer",
+        "city": "Indore",
+        "amount_inr": null
+      },
+      "raw_text": "{\"intent\": \"other\", \"sentiment\": \"neutral\", \"order_id\": null, \"product_name\": \"paneer\", \"city\": \"Indore\", \"amount_inr\": null}",
+      "raw_schema_errors": [],
+      "incorrect_fields": [
+        "intent"
+      ],
+      "hypothesis_to_check": "The selected intent differs from the labeled primary request. Check which event the customer is asking about.",
+      "proposed_improvement": "Add validation examples contrasting the predicted and expected intents on similar wording."
+    }
+  ],
+  "wall_seconds": 146.0499186515808
+}

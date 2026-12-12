@@ -1,0 +1,194 @@
+{
+  "evaluated_cases": 20,
+  "llm_model": "qwen2.5:7b",
+  "answer_accuracy": 0.95,
+  "correct_abstentions": 2,
+  "expected_abstentions": 2,
+  "abstention_accuracy": 1.0,
+  "sub_agent_accuracy": 1.0,
+  "tool_choice_accuracy": 0.9,
+  "citation_accuracy": 0.95,
+  "required_citation_coverage": 0.944444,
+  "cases": [
+    {
+      "case_id": "CASE-001",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-002",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-003",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-004",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-005",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-006",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-007",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-008",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-009",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-010",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-011",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-012",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-013",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-014",
+      "answer_correct": false,
+      "agent_choice_correct": true,
+      "tool_choice_correct": false,
+      "citation_correct": false,
+      "required_citations_found": 0,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-015",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-016",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": false,
+      "citation_correct": true,
+      "required_citations_found": 2,
+      "required_citations": 2
+    },
+    {
+      "case_id": "CASE-017",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 1,
+      "required_citations": 1
+    },
+    {
+      "case_id": "CASE-018",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 0,
+      "required_citations": 0
+    },
+    {
+      "case_id": "CASE-019",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 0,
+      "required_citations": 0
+    },
+    {
+      "case_id": "CASE-020",
+      "answer_correct": true,
+      "agent_choice_correct": true,
+      "tool_choice_correct": true,
+      "citation_correct": true,
+      "required_citations_found": 0,
+      "required_citations": 0
+    }
+  ]
+}

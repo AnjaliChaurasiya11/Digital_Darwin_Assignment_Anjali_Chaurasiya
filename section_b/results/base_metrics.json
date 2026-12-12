@@ -1,0 +1,332 @@
+{
+  "rows": 200,
+  "valid_json_rows": 7,
+  "valid_json_share": 0.035,
+  "strict_schema_rows": 7,
+  "strict_schema_share": 0.035,
+  "normalized_schema_share": 0.035,
+  "exact_match_rows": 1,
+  "exact_match": 0.005,
+  "field_f1": 0.07093596059113301,
+  "field_micro": {
+    "tp": 36,
+    "fp": 6,
+    "fn": 937,
+    "precision": 0.8571428571428571,
+    "recall": 0.03699897225077081,
+    "f1": 0.07093596059113301
+  },
+  "per_field": {
+    "intent": {
+      "tp": 1,
+      "fp": 6,
+      "fn": 199,
+      "precision": 0.14285714285714285,
+      "recall": 0.005,
+      "f1": 0.00966183574879227,
+      "accuracy": 0.005
+    },
+    "sentiment": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 193,
+      "precision": 1.0,
+      "recall": 0.035,
+      "f1": 0.06763285024154589,
+      "accuracy": 0.035
+    },
+    "order_id": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 157,
+      "precision": 1.0,
+      "recall": 0.042682926829268296,
+      "f1": 0.08187134502923976,
+      "accuracy": 0.035
+    },
+    "product_name": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 132,
+      "precision": 1.0,
+      "recall": 0.050359712230215826,
+      "f1": 0.0958904109589041,
+      "accuracy": 0.035
+    },
+    "city": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 133,
+      "precision": 1.0,
+      "recall": 0.05,
+      "f1": 0.09523809523809523,
+      "accuracy": 0.035
+    },
+    "amount_inr": {
+      "tp": 7,
+      "fp": 0,
+      "fn": 123,
+      "precision": 1.0,
+      "recall": 0.05384615384615385,
+      "f1": 0.10218978102189781,
+      "accuracy": 0.035
+    }
+  },
+  "intent_macro_f1": 0.005952380952380952,
+  "intent_per_class": {
+    "late_delivery": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 20,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "missing_item": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 20,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "damaged_item": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 20,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "wrong_item": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 20,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "refund_status": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 20,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "payment_issue": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 20,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "cancel_order": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 39,
+      "precision": 0.5,
+      "recall": 0.025,
+      "f1": 0.047619047619047616
+    },
+    "other": {
+      "tp": 0,
+      "fp": 5,
+      "fn": 40,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "by_language": {
+    "english": {
+      "rows": 120,
+      "valid_json_share": 0.058333333333333334,
+      "exact_match": 0.008333333333333333
+    },
+    "hinglish": {
+      "rows": 80,
+      "valid_json_share": 0.0,
+      "exact_match": 0.0
+    }
+  },
+  "entity_hallucination_rate": 0.0,
+  "entity_hallucination_count": 0,
+  "predicted_entity_count": 28,
+  "missing_entity_accuracy": 0.0,
+  "missing_entity_slots": 227,
+  "error_examples": [
+    {
+      "id": "TE-0029",
+      "input": "Could you explain where I can update the email address linked to the grocery app? The amount I am referring to is ₹4,695.75. The product on the order was sweet corn. Please use TE-7279-0029 as the order number. I have been happy with your service and appreciate you looking into this. I wanted to write the details down while they were still fresh in my mind.",
+      "expected": {
+        "intent": "other",
+        "sentiment": "positive",
+        "order_id": "TE-7279-0029",
+        "product_name": "sweet corn",
+        "city": null,
+        "amount_inr": 4695.75
+      },
+      "normalized_prediction": {
+        "intent": null,
+        "sentiment": null,
+        "order_id": null,
+        "product_name": null,
+        "city": null,
+        "amount_inr": null
+      },
+      "raw_text": "```json\n{\n  \"intent\": \"other\",\n  \"sentiment\": \"positive\",\n  \"order_id\": \"TE-7279-0029\",\n  \"product_name\": \"sweet corn\",\n  \"city\": \"Unknown\",\n  \"amount_inr\": 4695.75\n}\n```",
+      "raw_schema_errors": [
+        "invalid_json"
+      ],
+      "incorrect_fields": [
+        "intent",
+        "sentiment",
+        "order_id",
+        "product_name",
+        "city",
+        "amount_inr"
+      ],
+      "hypothesis_to_check": "The returned text is not one parseable JSON value. Check format adherence or a truncated response.",
+      "proposed_improvement": "Add completion-boundary examples and compare JSON-constrained decoding in a separate validation experiment."
+    },
+    {
+      "id": "TE-0163",
+      "input": "I need to cancel the order before the rider collects the groceries from the store. This request is for my order in Pune. The amount shown there was Rs. 5,001.25. Please use TE-1778-0163 as the order number. The item I mean is tomatoes. I have written down the information I can see in the app for your reference. You can reply here when you have had a chance to check the information.",
+      "expected": {
+        "intent": "cancel_order",
+        "sentiment": "neutral",
+        "order_id": "TE-1778-0163",
+        "product_name": "tomatoes",
+        "city": "Pune",
+        "amount_inr": 5001.25
+      },
+      "normalized_prediction": {
+        "intent": null,
+        "sentiment": null,
+        "order_id": null,
+        "product_name": null,
+        "city": null,
+        "amount_inr": null
+      },
+      "raw_text": "```json\n{\n  \"intent\": \"cancel_order\",\n  \"sentiment\": \"neutral\",\n  \"order_id\": \"TE-1778-0163\",\n  \"product_name\": \"tomatoes\",\n  \"city\": \"Pune\",\n  \"amount_inr\": 5001.25\n}\n```",
+      "raw_schema_errors": [
+        "invalid_json"
+      ],
+      "incorrect_fields": [
+        "intent",
+        "sentiment",
+        "order_id",
+        "product_name",
+        "city",
+        "amount_inr"
+      ],
+      "hypothesis_to_check": "The returned text is not one parseable JSON value. Check format adherence or a truncated response.",
+      "proposed_improvement": "Add completion-boundary examples and compare JSON-constrained decoding in a separate validation experiment."
+    },
+    {
+      "id": "TE-0156",
+      "input": "I was charged at checkout and the app gave me a transaction error instead of a confirmation. The amount I am referring to is ₹2,140.25. This request is for my order in Lucknow. Please use TE-4891-0156 as the order number. I have written down the information I can see in the app for your reference. A message back through the app would let me see the update when I am free.",
+      "expected": {
+        "intent": "payment_issue",
+        "sentiment": "neutral",
+        "order_id": "TE-4891-0156",
+        "product_name": null,
+        "city": "Lucknow",
+        "amount_inr": 2140.25
+      },
+      "normalized_prediction": {
+        "intent": null,
+        "sentiment": null,
+        "order_id": null,
+        "product_name": null,
+        "city": null,
+        "amount_inr": null
+      },
+      "raw_text": "```json\n{\n  \"intent\": \"payment_issue\",\n  \"sentiment\": \"negative\",\n  \"order_id\": \"TE-4891-0156\",\n  \"product_name\": null,\n  \"city\": \"Lucknow\",\n  \"amount_inr\": 214025\n}\n```",
+      "raw_schema_errors": [
+        "invalid_json"
+      ],
+      "incorrect_fields": [
+        "intent",
+        "sentiment",
+        "order_id",
+        "product_name",
+        "city",
+        "amount_inr"
+      ],
+      "hypothesis_to_check": "The returned text is not one parseable JSON value. Check format adherence or a truncated response.",
+      "proposed_improvement": "Add completion-boundary examples and compare JSON-constrained decoding in a separate validation experiment."
+    },
+    {
+      "id": "TE-0180",
+      "input": "I need to cancel the order before the rider collects the groceries from the store. Please use TE-7561-0180 as the order number. The product on the order was peanut butter. I have been happy with your service and appreciate you looking into this. You can reply here when you have had a chance to check the information.",
+      "expected": {
+        "intent": "cancel_order",
+        "sentiment": "positive",
+        "order_id": "TE-7561-0180",
+        "product_name": "peanut butter",
+        "city": null,
+        "amount_inr": null
+      },
+      "normalized_prediction": {
+        "intent": null,
+        "sentiment": null,
+        "order_id": null,
+        "product_name": null,
+        "city": null,
+        "amount_inr": null
+      },
+      "raw_text": "```json\n{\n  \"intent\": \"cancel_order\",\n  \"sentiment\": \"positive\",\n  \"order_id\": \"TE-7561-0180\",\n  \"product_name\": \"peanut butter\",\n  \"city\": \"Unknown\",\n  \"amount_inr\": null\n}\n```",
+      "raw_schema_errors": [
+        "invalid_json"
+      ],
+      "incorrect_fields": [
+        "intent",
+        "sentiment",
+        "order_id",
+        "product_name",
+        "city",
+        "amount_inr"
+      ],
+      "hypothesis_to_check": "The returned text is not one parseable JSON value. Check format adherence or a truncated response.",
+      "proposed_improvement": "Add completion-boundary examples and compare JSON-constrained decoding in a separate validation experiment."
+    },
+    {
+      "id": "TE-0013",
+      "input": "Rider store se saman lene aaye uske pehle mujhe order cancel karwana hai. Main basmati rice wale item ki baat kar raha hoon. Jis amount ki baat hai woh ₹3,340.75 hai. Aapki service ka experience achha raha hai aur isko dekhne ke liye shukriya. Details abhi yaad hain isliye turant sab likh kar bhej raha hoon.",
+      "expected": {
+        "intent": "cancel_order",
+        "sentiment": "positive",
+        "order_id": null,
+        "product_name": "basmati rice",
+        "city": null,
+        "amount_inr": 3340.75
+      },
+      "normalized_prediction": {
+        "intent": null,
+        "sentiment": null,
+        "order_id": null,
+        "product_name": null,
+        "city": null,
+        "amount_inr": null
+      },
+      "raw_text": "```json\n{\n  \"intent\": \"cancel_order\",\n  \"sentiment\": \"positive\",\n  \"order_id\": null,\n  \"product_name\": \"Main basmati rice wale item ki baat kar raha hoon\",\n  \"city\": \"Rider store\",\n  \"amount_inr\": 3340.75\n}\n```",
+      "raw_schema_errors": [
+        "invalid_json"
+      ],
+      "incorrect_fields": [
+        "intent",
+        "sentiment",
+        "order_id",
+        "product_name",
+        "city",
+        "amount_inr"
+      ],
+      "hypothesis_to_check": "The returned text is not one parseable JSON value. Check format adherence or a truncated response.",
+      "proposed_improvement": "Add completion-boundary examples and compare JSON-constrained decoding in a separate validation experiment."
+    }
+  ],
+  "wall_seconds": 110.35460376739502
+}

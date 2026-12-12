@@ -1,0 +1,15 @@
+{"step": 1, "agent": "orchestrator", "event": "plan", "tool": null, "args": {"agents": ["triage_agent", "account_agent", "policy_agent"]}, "status": "ok", "latency_ms": 3332.369}
+{"step": 2, "agent": "triage_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "triage_agent", "goal": "Triage the message and search help articles.", "inputs": {"case_id": "CASE-018"}}, "status": "ok", "latency_ms": 0}
+{"step": 3, "agent": "triage_agent", "event": "tool_call", "tool": "kb_search", "args": {"query": "order problem", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 4, "agent": "triage_agent", "event": "tool_result", "tool": "kb_search", "args": {"attempt": 1}, "status": "ok", "latency_ms": 27.246}
+{"step": 5, "agent": "triage_agent", "event": "tool_call", "tool": "kb_get_article", "args": {"article_id": "KB-015", "attempt": 1}, "status": "ok", "latency_ms": 0}
+{"step": 6, "agent": "triage_agent", "event": "tool_result", "tool": "kb_get_article", "args": {"attempt": 1}, "status": "ok", "latency_ms": 17.64}
+{"step": 7, "agent": "account_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "account_agent", "goal": "Verify order history and refund status.", "inputs": {"case_id": "CASE-018"}}, "status": "ok", "latency_ms": 0}
+{"step": 8, "agent": "account_agent", "event": "error", "tool": "orders_list", "args": {}, "status": "invalid_action", "latency_ms": 0}
+{"step": 9, "agent": "account_agent", "event": "error", "tool": "refunds_list", "args": {}, "status": "invalid_action", "latency_ms": 0}
+{"step": 10, "agent": "account_agent", "event": "error", "tool": "orders_list", "args": {}, "status": "invalid_action", "latency_ms": 0}
+{"step": 11, "agent": "account_agent", "event": "error", "tool": "refunds_list", "args": {}, "status": "invalid_action", "latency_ms": 0}
+{"step": 12, "agent": "account_agent", "event": "error", "tool": "orders_list", "args": {}, "status": "invalid_action", "latency_ms": 0}
+{"step": 13, "agent": "account_agent", "event": "error", "tool": "refunds_list", "args": {}, "status": "invalid_action", "latency_ms": 0}
+{"step": 14, "agent": "policy_agent", "event": "delegate", "tool": null, "args": {"from": "orchestrator", "to": "policy_agent", "goal": "Compute eligibility and net money from account facts.", "inputs": {"case_id": "CASE-018"}}, "status": "ok", "latency_ms": 0}
+{"step": 15, "agent": "orchestrator", "event": "final", "tool": null, "args": {"llm_calls": 7, "citations": []}, "status": "needs_clarification", "latency_ms": 0}

@@ -1,0 +1,200 @@
+{"id":"TE-0029","output":{"intent":"other","sentiment":"positive","order_id":"TE-7279-0029","product_name":"sweet corn","city":null,"amount_inr":4695.75}}
+{"id":"TE-0163","output":{"intent":"cancel_order","sentiment":"neutral","order_id":"TE-1778-0163","product_name":"tomatoes","city":"Pune","amount_inr":5001.25}}
+{"id":"TE-0156","output":{"intent":"payment_issue","sentiment":"neutral","order_id":"TE-4891-0156","product_name":null,"city":"Lucknow","amount_inr":2140.25}}
+{"id":"TE-0180","output":{"intent":"cancel_order","sentiment":"positive","order_id":"TE-7561-0180","product_name":"peanut butter","city":null,"amount_inr":null}}
+{"id":"TE-0013","output":{"intent":"cancel_order","sentiment":"positive","order_id":null,"product_name":"basmati rice","city":null,"amount_inr":3340.75}}
+{"id":"TE-0127","output":{"intent":"refund_status","sentiment":"positive","order_id":"TE-5774-0127","product_name":"brown eggs","city":"Dehradun","amount_inr":null}}
+{"id":"TE-0171","output":{"intent":"cancel_order","sentiment":"positive","order_id":"TE-7478-0171","product_name":"orange juice","city":"Patna","amount_inr":3239}}
+{"id":"TE-0050","output":{"intent":"late_delivery","sentiment":"negative","order_id":"TE-5471-0050","product_name":null,"city":"Nagpur","amount_inr":null}}
+{"id":"TE-0117","output":{"intent":"wrong_item","sentiment":"positive","order_id":"TE-6247-0117","product_name":null,"city":null,"amount_inr":null}}
+{"id":"TE-0009","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-2271-0009","product_name":"idli batter","city":"Ahmedabad","amount_inr":846}}
+{"id":"TE-0082","output":{"intent":"damaged_item","sentiment":"negative","order_id":null,"product_name":"garam masala","city":"Pune","amount_inr":null}}
+{"id":"TE-0020","output":{"intent":"cancel_order","sentiment":"neutral","order_id":"TE-5083-0020","product_name":"cooking oil","city":null,"amount_inr":3087.25}}
+{"id":"TE-0015","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-5194-0015","product_name":"idli batter","city":"Mysuru","amount_inr":1761.25}}
+{"id":"TE-0092","output":{"intent":"damaged_item","sentiment":"positive","order_id":"TE-7055-0092","product_name":"paneer","city":null,"amount_inr":1811.5}}
+{"id":"TE-0038","output":{"intent":"other","sentiment":"positive","order_id":"TE-1070-0038","product_name":"green apples","city":null,"amount_inr":4600}}
+{"id":"TE-0081","output":{"intent":"damaged_item","sentiment":"neutral","order_id":"TE-9377-0081","product_name":null,"city":"Dehradun","amount_inr":null}}
+{"id":"TE-0106","output":{"intent":"wrong_item","sentiment":"neutral","order_id":"TE-5565-0106","product_name":null,"city":null,"amount_inr":2467.5}}
+{"id":"TE-0166","output":{"intent":"cancel_order","sentiment":null,"order_id":"TE-7336-0166","product_name":null,"city":"Surat","amount_inr":null}}
+{"id":"TE-0063","output":{"intent":"late_delivery","sentiment":"negative","order_id":"TE-3656-0063","product_name":null,"city":"Bengaluru","amount_inr":null}}
+{"id":"TE-0124","output":{"intent":"refund_status","sentiment":"positive","order_id":"TE-7998-0124","product_name":null,"city":"Rajkot","amount_inr":854.75}}
+{"id":"TE-0008","output":{"intent":"cancel_order","sentiment":"neutral","order_id":null,"product_name":"brown eggs","city":"Nashik","amount_inr":2707}}
+{"id":"TE-0040","output":{"intent":"other","sentiment":"negative","order_id":"TE-2305-0040","product_name":"oat milk","city":null,"amount_inr":4139.5}}
+{"id":"TE-0023","output":{"intent":"other","sentiment":"positive","order_id":"TE-2659-0023","product_name":"cooking oil","city":"Kanpur","amount_inr":null}}
+{"id":"TE-0031","output":{"intent":"other","sentiment":"negative","order_id":"TE-1555-0031","product_name":"paneer","city":"Kochi","amount_inr":null}}
+{"id":"TE-0196","output":{"intent":"other","sentiment":"positive","order_id":"TE-5579-0196","product_name":"ragi flour","city":null,"amount_inr":108.5}}
+{"id":"TE-0120","output":{"intent":"wrong_item","sentiment":"positive","order_id":"TE-4770-0120","product_name":"oat milk","city":null,"amount_inr":1856.75}}
+{"id":"TE-0197","output":{"intent":"other","sentiment":"neutral","order_id":"TE-7824-0197","product_name":"tomatoes","city":"Pune","amount_inr":5068.5}}
+{"id":"TE-0181","output":{"intent":"other","sentiment":"positive","order_id":"TE-2744-0181","product_name":"green peas","city":"Surat","amount_inr":953.5}}
+{"id":"TE-0143","output":{"intent":"payment_issue","sentiment":"positive","order_id":null,"product_name":"wheat flour","city":"Lucknow","amount_inr":null}}
+{"id":"TE-0030","output":{"intent":"other","sentiment":"neutral","order_id":"TE-2817-0030","product_name":null,"city":"Surat","amount_inr":3240}}
+{"id":"TE-0048","output":{"intent":"late_delivery","sentiment":"positive","order_id":"TE-8728-0048","product_name":null,"city":"Bengaluru","amount_inr":1623}}
+{"id":"TE-0055","output":{"intent":"late_delivery","sentiment":"neutral","order_id":"TE-9154-0055","product_name":"idli batter","city":"Noida","amount_inr":253.25}}
+{"id":"TE-0111","output":{"intent":"wrong_item","sentiment":"positive","order_id":"TE-2575-0111","product_name":"oat milk","city":"Nashik","amount_inr":3300.25}}
+{"id":"TE-0136","output":{"intent":"refund_status","sentiment":"positive","order_id":null,"product_name":null,"city":"Jaipur","amount_inr":2548.75}}
+{"id":"TE-0060","output":{"intent":"late_delivery","sentiment":"positive","order_id":"TE-6860-0060","product_name":null,"city":"Noida","amount_inr":216.5}}
+{"id":"TE-0141","output":{"intent":"payment_issue","sentiment":"neutral","order_id":"TE-8055-0141","product_name":null,"city":null,"amount_inr":2811}}
+{"id":"TE-0100","output":{"intent":"damaged_item","sentiment":"negative","order_id":"TE-3608-0100","product_name":null,"city":"Chennai","amount_inr":1212}}
+{"id":"TE-0024","output":{"intent":"other","sentiment":"neutral","order_id":"TE-4679-0024","product_name":null,"city":"Chandigarh","amount_inr":null}}
+{"id":"TE-0041","output":{"intent":"late_delivery","sentiment":"negative","order_id":null,"product_name":"oat milk","city":"Kolkata","amount_inr":4938.75}}
+{"id":"TE-0161","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-5784-0161","product_name":"orange juice","city":"Visakhapatnam","amount_inr":5117}}
+{"id":"TE-0137","output":{"intent":"refund_status","sentiment":"neutral","order_id":"TE-7232-0137","product_name":"idli batter","city":"Hyderabad","amount_inr":1755.5}}
+{"id":"TE-0012","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-6348-0012","product_name":null,"city":"Bengaluru","amount_inr":2410}}
+{"id":"TE-0186","output":{"intent":"other","sentiment":"negative","order_id":"TE-8802-0186","product_name":"sesame seeds","city":null,"amount_inr":4975.5}}
+{"id":"TE-0017","output":{"intent":"cancel_order","sentiment":"neutral","order_id":"TE-5320-0017","product_name":"brown eggs","city":"Chandigarh","amount_inr":null}}
+{"id":"TE-0019","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-2086-0019","product_name":"tomatoes","city":"Hyderabad","amount_inr":3244.25}}
+{"id":"TE-0043","output":{"intent":"late_delivery","sentiment":"neutral","order_id":"TE-9613-0043","product_name":null,"city":"Kolkata","amount_inr":null}}
+{"id":"TE-0032","output":{"intent":"other","sentiment":"positive","order_id":"TE-2644-0032","product_name":"toor dal","city":"Nagpur","amount_inr":4663.5}}
+{"id":"TE-0131","output":{"intent":"refund_status","sentiment":"neutral","order_id":"TE-5419-0131","product_name":"lemon pickle","city":null,"amount_inr":5280.25}}
+{"id":"TE-0091","output":{"intent":"damaged_item","sentiment":"negative","order_id":"TE-5686-0091","product_name":"tea bags","city":"Visakhapatnam","amount_inr":null}}
+{"id":"TE-0193","output":{"intent":"other","sentiment":"positive","order_id":"TE-4535-0193","product_name":"lemon pickle","city":"Hyderabad","amount_inr":1622.75}}
+{"id":"TE-0002","output":{"intent":"cancel_order","sentiment":"neutral","order_id":null,"product_name":"green peas","city":"Thane","amount_inr":null}}
+{"id":"TE-0065","output":{"intent":"missing_item","sentiment":"neutral","order_id":"TE-2485-0065","product_name":"wheat flour","city":"Bengaluru","amount_inr":861.75}}
+{"id":"TE-0200","output":{"intent":"other","sentiment":"neutral","order_id":"TE-3838-0200","product_name":"green apples","city":"Dehradun","amount_inr":2891.25}}
+{"id":"TE-0177","output":{"intent":"cancel_order","sentiment":"positive","order_id":"TE-1463-0177","product_name":null,"city":"Ranchi","amount_inr":null}}
+{"id":"TE-0179","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-1817-0179","product_name":"cooking oil","city":"Kanpur","amount_inr":1238}}
+{"id":"TE-0118","output":{"intent":"wrong_item","sentiment":"neutral","order_id":"TE-1931-0118","product_name":"cashews","city":"Nagpur","amount_inr":4876}}
+{"id":"TE-0022","output":{"intent":"other","sentiment":"negative","order_id":null,"product_name":"ragi flour","city":"Patna","amount_inr":2272.25}}
+{"id":"TE-0158","output":{"intent":"payment_issue","sentiment":"positive","order_id":"TE-2385-0158","product_name":"oat milk","city":"Thane","amount_inr":1333.75}}
+{"id":"TE-0119","output":{"intent":"wrong_item","sentiment":"negative","order_id":"TE-9629-0119","product_name":"peanut butter","city":null,"amount_inr":null}}
+{"id":"TE-0021","output":{"intent":"other","sentiment":"neutral","order_id":null,"product_name":"curd","city":"Rajkot","amount_inr":3229.75}}
+{"id":"TE-0047","output":{"intent":"late_delivery","sentiment":"negative","order_id":"TE-7747-0047","product_name":null,"city":null,"amount_inr":4960}}
+{"id":"TE-0199","output":{"intent":"other","sentiment":"positive","order_id":"TE-6235-0199","product_name":null,"city":"Jaipur","amount_inr":1533.25}}
+{"id":"TE-0172","output":{"intent":"cancel_order","sentiment":"neutral","order_id":"TE-6806-0172","product_name":"cooking oil","city":null,"amount_inr":1150.75}}
+{"id":"TE-0198","output":{"intent":"other","sentiment":"negative","order_id":"TE-3199-0198","product_name":null,"city":"Patna","amount_inr":813}}
+{"id":"TE-0062","output":{"intent":"other","sentiment":"neutral","order_id":"TE-5040-0062","product_name":"cooking oil","city":"Visakhapatnam","amount_inr":null}}
+{"id":"TE-0051","output":{"intent":"late_delivery","sentiment":"positive","order_id":"TE-6685-0051","product_name":null,"city":"Pune","amount_inr":2624.25}}
+{"id":"TE-0113","output":{"intent":"wrong_item","sentiment":"negative","order_id":null,"product_name":"tomatoes","city":"Chennai","amount_inr":null}}
+{"id":"TE-0128","output":{"intent":"refund_status","sentiment":"neutral","order_id":null,"product_name":"cooking oil","city":null,"amount_inr":253.25}}
+{"id":"TE-0115","output":{"intent":"wrong_item","sentiment":"neutral","order_id":"TE-3105-0115","product_name":null,"city":"Pune","amount_inr":371}}
+{"id":"TE-0183","output":{"intent":"other","sentiment":"negative","order_id":"TE-6773-0183","product_name":"wheat flour","city":"Bengaluru","amount_inr":3443}}
+{"id":"TE-0068","output":{"intent":"missing_item","sentiment":"neutral","order_id":"TE-1798-0068","product_name":"spinach","city":"Dehradun","amount_inr":2009.25}}
+{"id":"TE-0107","output":{"intent":"wrong_item","sentiment":"negative","order_id":"TE-2539-0107","product_name":"lemon pickle","city":"Rajkot","amount_inr":3548}}
+{"id":"TE-0004","output":{"intent":"cancel_order","sentiment":"positive","order_id":"TE-5191-0004","product_name":null,"city":"Chennai","amount_inr":3990.25}}
+{"id":"TE-0080","output":{"intent":"other","sentiment":"neutral","order_id":null,"product_name":"paneer","city":"Indore","amount_inr":null}}
+{"id":"TE-0078","output":{"intent":"late_delivery","sentiment":"negative","order_id":"TE-8843-0078","product_name":"idli batter","city":null,"amount_inr":2161}}
+{"id":"TE-0057","output":{"intent":"late_delivery","sentiment":"positive","order_id":"TE-6014-0057","product_name":null,"city":"Pune","amount_inr":4511.5}}
+{"id":"TE-0145","output":{"intent":"payment_issue","sentiment":"negative","order_id":"TE-1379-0145","product_name":"sesame seeds","city":null,"amount_inr":4655}}
+{"id":"TE-0011","output":{"intent":"cancel_order","sentiment":"neutral","order_id":"TE-7623-0011","product_name":null,"city":"Nagpur","amount_inr":1561.25}}
+{"id":"TE-0007","output":{"intent":"cancel_order","sentiment":"positive","order_id":"TE-8134-0007","product_name":"tea bags","city":"Surat","amount_inr":4258.25}}
+{"id":"TE-0090","output":{"intent":"damaged_item","sentiment":"neutral","order_id":"TE-9347-0090","product_name":null,"city":"Rajkot","amount_inr":4474.75}}
+{"id":"TE-0129","output":{"intent":"refund_status","sentiment":"negative","order_id":"TE-8222-0129","product_name":"spinach","city":"Chennai","amount_inr":null}}
+{"id":"TE-0087","output":{"intent":"damaged_item","sentiment":"neutral","order_id":"TE-3556-0087","product_name":"sweet corn","city":"Nagpur","amount_inr":4697.5}}
+{"id":"TE-0101","output":{"intent":"wrong_item","sentiment":"negative","order_id":"TE-4316-0101","product_name":null,"city":"Indore","amount_inr":4271.5}}
+{"id":"TE-0147","output":{"intent":"payment_issue","sentiment":"neutral","order_id":null,"product_name":"cooking oil","city":"Bhubaneswar","amount_inr":null}}
+{"id":"TE-0014","output":{"intent":"cancel_order","sentiment":"neutral","order_id":"TE-1516-0014","product_name":"garam masala","city":"Lucknow","amount_inr":4858.25}}
+{"id":"TE-0148","output":{"intent":"payment_issue","sentiment":"negative","order_id":"TE-1837-0148","product_name":"coconut water","city":null,"amount_inr":4111.25}}
+{"id":"TE-0139","output":{"intent":"refund_status","sentiment":"positive","order_id":null,"product_name":"tea bags","city":null,"amount_inr":null}}
+{"id":"TE-0108","output":{"intent":"wrong_item","sentiment":"positive","order_id":"TE-5849-0108","product_name":"oat milk","city":"Visakhapatnam","amount_inr":5041.75}}
+{"id":"TE-0126","output":{"intent":"refund_status","sentiment":"negative","order_id":"TE-7505-0126","product_name":null,"city":"Chennai","amount_inr":null}}
+{"id":"TE-0075","output":{"intent":"other","sentiment":"negative","order_id":null,"product_name":"orange juice","city":"Dehradun","amount_inr":null}}
+{"id":"TE-0102","output":{"intent":"wrong_item","sentiment":"positive","order_id":"TE-6188-0102","product_name":"paneer","city":"Noida","amount_inr":null}}
+{"id":"TE-0149","output":{"intent":"payment_issue","sentiment":"positive","order_id":"TE-2324-0149","product_name":"brown eggs","city":null,"amount_inr":2704}}
+{"id":"TE-0114","output":{"intent":"wrong_item","sentiment":"positive","order_id":"TE-9107-0114","product_name":null,"city":"Indore","amount_inr":3388.75}}
+{"id":"TE-0058","output":{"intent":"late_delivery","sentiment":"neutral","order_id":"TE-3510-0058","product_name":"coconut water","city":"Visakhapatnam","amount_inr":4499.75}}
+{"id":"TE-0154","output":{"intent":"payment_issue","sentiment":"negative","order_id":"TE-4728-0154","product_name":"sesame seeds","city":null,"amount_inr":null}}
+{"id":"TE-0056","output":{"intent":"late_delivery","sentiment":"negative","order_id":null,"product_name":"lemon pickle","city":null,"amount_inr":null}}
+{"id":"TE-0165","output":{"intent":"cancel_order","sentiment":"positive","order_id":"TE-1984-0165","product_name":"spinach","city":"Ranchi","amount_inr":2592.25}}
+{"id":"TE-0185","output":{"intent":"other","sentiment":"neutral","order_id":"TE-4186-0185","product_name":null,"city":"Surat","amount_inr":null}}
+{"id":"TE-0086","output":{"intent":"damaged_item","sentiment":"positive","order_id":"TE-4771-0086","product_name":"peanut butter","city":null,"amount_inr":null}}
+{"id":"TE-0184","output":{"intent":"other","sentiment":"positive","order_id":"TE-9690-0184","product_name":"green apples","city":"Rajkot","amount_inr":436}}
+{"id":"TE-0189","output":{"intent":"other","sentiment":"negative","order_id":"TE-4078-0189","product_name":"cooking oil","city":"Nagpur","amount_inr":1044.75}}
+{"id":"TE-0079","output":{"intent":"missing_item","sentiment":"positive","order_id":"TE-3284-0079","product_name":"oat milk","city":"Surat","amount_inr":854.5}}
+{"id":"TE-0094","output":{"intent":"damaged_item","sentiment":"negative","order_id":"TE-2116-0094","product_name":"milk","city":"Mysuru","amount_inr":552.5}}
+{"id":"TE-0182","output":{"intent":"other","sentiment":"neutral","order_id":null,"product_name":"curd","city":"Noida","amount_inr":null}}
+{"id":"TE-0037","output":{"intent":"other","sentiment":"negative","order_id":null,"product_name":null,"city":null,"amount_inr":4824.5}}
+{"id":"TE-0164","output":{"intent":"cancel_order","sentiment":"negative","order_id":null,"product_name":"spinach","city":"Nagpur","amount_inr":667.25}}
+{"id":"TE-0028","output":{"intent":"other","sentiment":"negative","order_id":"TE-2783-0028","product_name":"wheat flour","city":"Indore","amount_inr":4841.5}}
+{"id":"TE-0125","output":{"intent":"refund_status","sentiment":"neutral","order_id":"TE-2438-0125","product_name":"cashews","city":"Noida","amount_inr":3297.25}}
+{"id":"TE-0167","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-8846-0167","product_name":"ragi flour","city":null,"amount_inr":null}}
+{"id":"TE-0122","output":{"intent":"refund_status","sentiment":"neutral","order_id":"TE-6715-0122","product_name":"sesame seeds","city":"Ranchi","amount_inr":1786.25}}
+{"id":"TE-0018","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-4973-0018","product_name":"tomatoes","city":"Thane","amount_inr":4741.5}}
+{"id":"TE-0036","output":{"intent":"other","sentiment":"neutral","order_id":"TE-2633-0036","product_name":null,"city":"Ranchi","amount_inr":null}}
+{"id":"TE-0044","output":{"intent":"late_delivery","sentiment":"negative","order_id":"TE-6582-0044","product_name":"tea bags","city":"Ahmedabad","amount_inr":null}}
+{"id":"TE-0150","output":{"intent":"payment_issue","sentiment":"neutral","order_id":"TE-1512-0150","product_name":"tea bags","city":"Indore","amount_inr":3931.25}}
+{"id":"TE-0140","output":{"intent":"refund_status","sentiment":"neutral","order_id":"TE-4937-0140","product_name":"bread rolls","city":null,"amount_inr":null}}
+{"id":"TE-0195","output":{"intent":"other","sentiment":"negative","order_id":"TE-4845-0195","product_name":"tea bags","city":"Patna","amount_inr":2576}}
+{"id":"TE-0170","output":{"intent":"cancel_order","sentiment":"negative","order_id":"9668-0170","product_name":null,"city":"Nashik","amount_inr":951}}
+{"id":"TE-0005","output":{"intent":"cancel_order","sentiment":"neutral","order_id":"TE-5521-0005","product_name":"saman","city":null,"amount_inr":734.5}}
+{"id":"TE-0194","output":{"intent":"other","sentiment":"neutral","order_id":"TE-3812-0194","product_name":"peanut butter","city":null,"amount_inr":null}}
+{"id":"TE-0026","output":{"intent":"other","sentiment":"positive","order_id":"TE-1312-0026","product_name":"idli batter","city":null,"amount_inr":null}}
+{"id":"TE-0067","output":{"intent":"other","sentiment":"positive","order_id":"TE-4778-0067","product_name":null,"city":null,"amount_inr":4145}}
+{"id":"TE-0071","output":{"intent":"late_delivery","sentiment":"neutral","order_id":"TE-2236-0071","product_name":"toor dal","city":"Patna","amount_inr":3136.5}}
+{"id":"TE-0103","output":{"intent":"wrong_item","sentiment":"neutral","order_id":null,"product_name":null,"city":"Dehradun","amount_inr":null}}
+{"id":"TE-0016","output":{"intent":"cancel_order","sentiment":"positive","order_id":"TE-7745-0016","product_name":"sesame seeds","city":"Mysuru","amount_inr":null}}
+{"id":"TE-0178","output":{"intent":"cancel_order","sentiment":"neutral","order_id":"TE-3967-0178","product_name":"cashews","city":null,"amount_inr":4913}}
+{"id":"TE-0034","output":{"intent":"other","sentiment":"negative","order_id":"TE-7835-0034","product_name":"tea bags","city":"Surat","amount_inr":3360}}
+{"id":"TE-0146","output":{"intent":"payment_issue","sentiment":"positive","order_id":null,"product_name":null,"city":"Patna","amount_inr":1589}}
+{"id":"TE-0153","output":{"intent":"payment_issue","sentiment":"neutral","order_id":"TE-9094-0153","product_name":null,"city":null,"amount_inr":2798}}
+{"id":"TE-0104","output":{"intent":"wrong_item","sentiment":"negative","order_id":null,"product_name":null,"city":"Hyderabad","amount_inr":null}}
+{"id":"TE-0174","output":{"intent":"cancel_order","sentiment":"positive","order_id":null,"product_name":"paneer","city":"Mysuru","amount_inr":null}}
+{"id":"TE-0025","output":{"intent":"other","sentiment":"negative","order_id":"TE-9144-0025","product_name":"curd","city":null,"amount_inr":null}}
+{"id":"TE-0083","output":{"intent":"damaged_item","sentiment":"positive","order_id":"TE-3070-0083","product_name":"wheat flour","city":"Kolkata","amount_inr":4081.25}}
+{"id":"TE-0175","output":{"intent":"cancel_order","sentiment":"neutral","order_id":"TE-8488-0175","product_name":"tea bags","city":"Surat","amount_inr":2491.25}}
+{"id":"TE-0084","output":{"intent":"damaged_item","sentiment":"neutral","order_id":"TE-2806-0084","product_name":null,"city":"Kolkata","amount_inr":3090}}
+{"id":"TE-0160","output":{"intent":"payment_issue","sentiment":"negative","order_id":"TE-3549-0160","product_name":null,"city":null,"amount_inr":4912.25}}
+{"id":"TE-0192","output":{"intent":"other","sentiment":"negative","order_id":"TE-2763-0192","product_name":null,"city":null,"amount_inr":5259.25}}
+{"id":"TE-0110","output":{"intent":"wrong_item","sentiment":"negative","order_id":"TE-4995-0110","product_name":"lemon pickle","city":"Rajkot","amount_inr":157.75}}
+{"id":"TE-0159","output":{"intent":"payment_issue","sentiment":"neutral","order_id":"TE-6566-0159","product_name":null,"city":"Ahmedabad","amount_inr":null}}
+{"id":"TE-0003","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-3931-0003","product_name":null,"city":null,"amount_inr":null}}
+{"id":"TE-0123","output":{"intent":"payment_issue","sentiment":"negative","order_id":"TE-6053-0123","product_name":"bread rolls","city":null,"amount_inr":null}}
+{"id":"TE-0187","output":{"intent":"other","sentiment":"positive","order_id":"TE-8894-0187","product_name":"tomatoes","city":null,"amount_inr":1833.25}}
+{"id":"TE-0096","output":{"intent":"other","sentiment":"neutral","order_id":"TE-2802-0096","product_name":null,"city":"Ahmedabad","amount_inr":4545.5}}
+{"id":"TE-0134","output":{"intent":"refund_status","sentiment":"neutral","order_id":null,"product_name":"cooking oil","city":"Bengaluru","amount_inr":null}}
+{"id":"TE-0042","output":{"intent":"late_delivery","sentiment":"positive","order_id":"TE-9140-0042","product_name":"cashews","city":"Mysuru","amount_inr":null}}
+{"id":"TE-0089","output":{"intent":"other","sentiment":"positive","order_id":"TE-9486-0089","product_name":"toor dal","city":null,"amount_inr":2247.25}}
+{"id":"TE-0151","output":{"intent":"payment_issue","sentiment":"negative","order_id":"TE-7136-0151","product_name":"tea bags","city":null,"amount_inr":1415.75}}
+{"id":"TE-0152","output":{"intent":"payment_issue","sentiment":"positive","order_id":"TE-3617-0152","product_name":"basmati rice","city":"Dehradun","amount_inr":5139}}
+{"id":"TE-0053","output":{"intent":"late_delivery","sentiment":"negative","order_id":"TE-5916-0053","product_name":"spinach","city":"Visakhapatnam","amount_inr":null}}
+{"id":"TE-0069","output":{"intent":"missing_item","sentiment":"negative","order_id":"TE-2629-0069","product_name":"cooking oil","city":"Indore","amount_inr":1558.5}}
+{"id":"TE-0116","output":{"intent":"wrong_item","sentiment":"negative","order_id":"TE-7176-0116","product_name":"basmati rice","city":"Patna","amount_inr":753}}
+{"id":"TE-0006","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-9471-0006","product_name":null,"city":"Dehradun","amount_inr":2644.25}}
+{"id":"TE-0088","output":{"intent":"damaged_item","sentiment":"negative","order_id":"TE-3303-0088","product_name":null,"city":null,"amount_inr":null}}
+{"id":"TE-0085","output":{"intent":"damaged_item","sentiment":"negative","order_id":null,"product_name":"green peas","city":"Kanpur","amount_inr":4695.75}}
+{"id":"TE-0142","output":{"intent":"payment_issue","sentiment":"negative","order_id":"TE-3865-0142","product_name":null,"city":"Jaipur","amount_inr":3333.75}}
+{"id":"TE-0035","output":{"intent":"other","sentiment":"positive","order_id":"TE-5278-0035","product_name":"bread rolls","city":null,"amount_inr":null}}
+{"id":"TE-0099","output":{"intent":"damaged_item","sentiment":"neutral","order_id":"4106-0099","product_name":"tomatoes","city":"Bhubaneswar","amount_inr":4465}}
+{"id":"TE-0190","output":{"intent":"other","sentiment":"positive","order_id":"TE-7383-0190","product_name":null,"city":"Nagpur","amount_inr":4989.25}}
+{"id":"TE-0144","output":{"intent":"payment_issue","sentiment":"neutral","order_id":"TE-1468-0144","product_name":"paneer","city":"Kolkata","amount_inr":null}}
+{"id":"TE-0064","output":{"intent":"late_delivery","sentiment":"positive","order_id":"TE-3970-0064","product_name":"ragi flour","city":"Nashik","amount_inr":null}}
+{"id":"TE-0073","output":{"intent":"other","sentiment":"positive","order_id":"TE-2417-0073","product_name":"sweet corn","city":"Noida","amount_inr":null}}
+{"id":"TE-0045","output":{"intent":"late_delivery","sentiment":"positive","order_id":"TE-3556-0045","product_name":"cooking oil","city":"Chennai","amount_inr":1140.5}}
+{"id":"TE-0074","output":{"intent":"missing_item","sentiment":"neutral","order_id":"TE-2865-0074","product_name":"cooking oil","city":"Hyderabad","amount_inr":5177.75}}
+{"id":"TE-0093","output":{"intent":"other","sentiment":"neutral","order_id":"TE-6652-0093","product_name":"coconut water","city":"Rajkot","amount_inr":null}}
+{"id":"TE-0169","output":{"intent":"cancel_order","sentiment":"neutral","order_id":null,"product_name":"tomatoes","city":null,"amount_inr":3040}}
+{"id":"TE-0130","output":{"intent":"refund_status","sentiment":"positive","order_id":"TE-9730-0130","product_name":"wheat flour","city":null,"amount_inr":984.5}}
+{"id":"TE-0010","output":{"intent":"cancel_order","sentiment":"positive","order_id":null,"product_name":null,"city":"Thane","amount_inr":1670.25}}
+{"id":"TE-0176","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-8851-0176","product_name":null,"city":"Jaipur","amount_inr":3229.5}}
+{"id":"TE-0157","output":{"intent":"payment_issue","sentiment":"negative","order_id":"TE-1397-0157","product_name":"cashews","city":null,"amount_inr":5199.5}}
+{"id":"TE-0112","output":{"intent":"wrong_item","sentiment":"neutral","order_id":"TE-8466-0112","product_name":"idli batter","city":"Kochi","amount_inr":1856.5}}
+{"id":"TE-0098","output":{"intent":"damaged_item","sentiment":"positive","order_id":"TE-8185-0098","product_name":"orange juice","city":"Dehradun","amount_inr":null}}
+{"id":"TE-0135","output":{"intent":"refund_status","sentiment":"negative","order_id":"TE-7938-0135","product_name":"bread rolls","city":null,"amount_inr":null}}
+{"id":"TE-0027","output":{"intent":"other","sentiment":"neutral","order_id":"TE-7502-0027","product_name":null,"city":"Patna","amount_inr":2326.25}}
+{"id":"TE-0095","output":{"intent":"damaged_item","sentiment":"positive","order_id":"TE-9438-0095","product_name":"peanut butter","city":"Kochi","amount_inr":3959.5}}
+{"id":"TE-0121","output":{"intent":"refund_status","sentiment":"positive","order_id":null,"product_name":null,"city":null,"amount_inr":2149.75}}
+{"id":"TE-0054","output":{"intent":"late_delivery","sentiment":"positive","order_id":"TE-7717-0054","product_name":"wheat flour","city":"Mysuru","amount_inr":null}}
+{"id":"TE-0066","output":{"intent":"late_delivery","sentiment":"negative","order_id":"TE-4944-0066","product_name":"brown eggs","city":null,"amount_inr":3375.75}}
+{"id":"TE-0061","output":{"intent":"late_delivery","sentiment":"positive","order_id":"TE-3307-0061","product_name":null,"city":"Bengaluru","amount_inr":1790.5}}
+{"id":"TE-0059","output":{"intent":"late_delivery","sentiment":"negative","order_id":"TE-2359-0059","product_name":null,"city":"Patna","amount_inr":null}}
+{"id":"TE-0155","output":{"intent":"payment_issue","sentiment":"positive","order_id":"TE-6638-0155","product_name":"paneer","city":null,"amount_inr":2439.25}}
+{"id":"TE-0138","output":{"intent":"refund_status","sentiment":"negative","order_id":null,"product_name":"curd","city":null,"amount_inr":null}}
+{"id":"TE-0133","output":{"intent":"refund_status","sentiment":"positive","order_id":"TE-1591-0133","product_name":"green peas","city":"Jaipur","amount_inr":null}}
+{"id":"TE-0191","output":{"intent":"other","sentiment":"neutral","order_id":null,"product_name":"sweet corn","city":"Thane","amount_inr":null}}
+{"id":"TE-0077","output":{"intent":"missing_item","sentiment":"neutral","order_id":"TE-9812-0077","product_name":"brown eggs","city":"Rajkot","amount_inr":1265.25}}
+{"id":"TE-0052","output":{"intent":"late_delivery","sentiment":"neutral","order_id":"TE-5739-0052","product_name":"spinach","city":null,"amount_inr":2993.75}}
+{"id":"TE-0188","output":{"intent":"other","sentiment":"neutral","order_id":null,"product_name":null,"city":null,"amount_inr":2130.75}}
+{"id":"TE-0105","output":{"intent":"wrong_item","sentiment":"positive","order_id":"TE-3297-0105","product_name":null,"city":"Indore","amount_inr":3987.75}}
+{"id":"TE-0070","output":{"intent":"late_delivery","sentiment":"positive","order_id":"TE-3336-0070","product_name":null,"city":"Pune","amount_inr":2389.5}}
+{"id":"TE-0049","output":{"intent":"late_delivery","sentiment":"neutral","order_id":"TE-3539-0049","product_name":null,"city":"Pune","amount_inr":4440.5}}
+{"id":"TE-0132","output":{"intent":"payment_issue","sentiment":"negative","order_id":"TE-1272-0132","product_name":null,"city":"Dehradun","amount_inr":null}}
+{"id":"TE-0046","output":{"intent":"late_delivery","sentiment":"neutral","order_id":null,"product_name":"basmati rice","city":null,"amount_inr":4220.75}}
+{"id":"TE-0173","output":{"intent":"cancel_order","sentiment":"negative","order_id":"TE-2612-0173","product_name":null,"city":"Ranchi","amount_inr":null}}
+{"id":"TE-0109","output":{"intent":"wrong_item","sentiment":"neutral","order_id":null,"product_name":"sesame seeds","city":null,"amount_inr":3035.25}}
+{"id":"TE-0097","output":{"intent":"damaged_item","sentiment":"negative","order_id":"TE-2684-0097","product_name":"tea bags","city":null,"amount_inr":923.5}}
+{"id":"TE-0001","output":{"intent":"cancel_order","sentiment":"positive","order_id":"TE-3101-0001","product_name":"cooking oil","city":null,"amount_inr":null}}
+{"id":"TE-0076","output":{"intent":"late_delivery","sentiment":"positive","order_id":null,"product_name":"green peas","city":"Nashik","amount_inr":729.5}}
+{"id":"TE-0039","output":{"intent":"other","sentiment":"neutral","order_id":null,"product_name":"lemon pickle","city":"Kochi","amount_inr":null}}
+{"id":"TE-0162","output":{"intent":"cancel_order","sentiment":"positive","order_id":"TE-9099-0162","product_name":"idli batter","city":"Visakhapatnam","amount_inr":329.25}}
+{"id":"TE-0168","output":{"intent":"cancel_order","sentiment":"positive","order_id":"TE-1700-0168","product_name":"basmati rice","city":null,"amount_inr":null}}
+{"id":"TE-0072","output":{"intent":"other","sentiment":"negative","order_id":"TE-8395-0072","product_name":"green peas","city":"Kolkata","amount_inr":null}}
+{"id":"TE-0033","output":{"intent":"other","sentiment":"neutral","order_id":null,"product_name":"basmati rice","city":"Mysuru","amount_inr":null}}
